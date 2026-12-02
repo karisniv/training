@@ -1,0 +1,6 @@
+@TourWebAPI_HostAddress = http://localhost:5122
+
+GET {{TourWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

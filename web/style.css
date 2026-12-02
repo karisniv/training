@@ -1,0 +1,55 @@
+ 
+         .web { color: #2563eb; }
+         .mobile { color: #dc2626; }
+         .cloud { color: #a369a1; }
+         .consult { color: #059669; }
+         .fruit-list {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+          }
+          .fruit-item {
+            cursor: pointer;
+            padding: 10px;
+            border: 2px solid green;
+            border-radius: 8px;
+          }
+          .fruit-item.active {
+            border-color: darkred;
+            background-color: #ffebee;
+          }
+    .top-bar{
+    display:flex;
+    background-color: #2563eb;
+    color:#fefefe;
+    font-size: 28px;
+    align-items: center;
+    margin-left: 10px;
+ }
+ 
+ .top-bar i {
+    margin-left: auto;
+    margin-right: 10px;
+    font-size: 24px;
+ }
+ #cart-badge{
+    position:absolute;
+    top: 6px;
+    right: 8px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    min-width: 18px;
+    height:18px;
+    border-radius:50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .disc_section{
+    padding: 10px;
+
+
+ }
+ 

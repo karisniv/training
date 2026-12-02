@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TourTest/TourTest.csproj" Id="5a7f7723-4ad1-4a85-a5b8-4343e23f7de9" />
+  <Project Path="TourWebAPI.csproj" />
+</Solution>

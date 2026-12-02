@@ -1,0 +1,41 @@
+<html lang="en">
+  <head>
+    <title>Welcome to Kaar</title>
+   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+  <body>
+   
+   
+    <div class="top-bar">Fruit shop
+      <i class="fa fa-plus-circle" id="add-fruit"></i>
+      <i class="fa fa-shopping-cart"><span id="cart-badge">3</span></i>
+    </div>
+    <div class="fruit-list" id="fruit-container">
+    </div>
+    <div id="add-fruit-section">
+      <p>Add new fruit form</p>
+      <form id ="add-fruit-form">
+        <div class="form-group">
+          <label>Fruit name</label>
+          <input type="text" id="fruit-name" required />
+        </div>  
+        <div class="form-group">
+          <label>Fruit price</label>
+          <input type="text" id="fruit-price" required />
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+      <button id="btn-fruit-list">View fruit list</button>
+    </div>
+    <div class="disc_section">
+      <label>Coupon code:</label>
+      <input type="text" id="disc_val"></input>
+      <button id="disc_btn">Apply Discount</button>
+    </div>
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+  </body>  
+</html>
